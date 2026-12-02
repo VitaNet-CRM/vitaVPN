@@ -8,9 +8,9 @@
 
 فایل‌ها برای چهار معماری ارائه می‌شوند. برای حفظ فعال‌سازی و تنظیمات، APK مناسب دستگاه را روی نسخهٔ قبلی نصب کنید. حداقل نسخهٔ موردنیاز Android 7.0 است.
 
-## ویندوز **1.0.29**
+## ویندوز **1.0.30**
 
-[نصب‌کننده و فایل‌های MSI در GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/windows-v1.0.29) · [MSI ۶۴ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.29-x64.msi) · [MSI ۳۲ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.29-x86.msi)
+[نصب‌کننده و فایل‌های MSI در GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/windows-v1.0.30) · [MSI ۶۴ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.30-x64.msi) · [MSI ۳۲ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.30-x86.msi)
 
 ## پایداری دریافت اطلاعات از CRM
 
