@@ -2,11 +2,17 @@
 
 آخرین نسخه‌های اصلی برای اندروید و ویندوز.
 
-## اندروید **1.0.27** · ساخت ۱۶۳
+## اندروید **1.0.28**
 
-[دریافت APK از GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/android-v1.0.27-163) · [صفحهٔ دانلود سایت](https://app.barfisho.ir/apps)
+[صفحهٔ انتشار و فایل‌های GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/android-v1.0.28-168) · [صفحهٔ دانلود سایت](https://app.barfisho.ir/apps)
 
-فایل‌ها برای چهار معماری ارائه می‌شوند. برای حفظ فعال‌سازی و تنظیمات، APK مناسب دستگاه را روی نسخهٔ قبلی نصب کنید. حداقل نسخهٔ موردنیاز Android 7.0 است.
+### اندروید ۸ و بالاتر
+- [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-168-arm64-v8a-Android8plus.apk)
+- [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-168-armeabi-v7a-Android8plus.apk)
+
+### اندروید ۷ و ۷٫۱
+- [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-167-arm64-v8a-Android7.apk)
+- [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-167-armeabi-v7a-Android7.apk)
 
 ## ویندوز **1.0.30**
 
