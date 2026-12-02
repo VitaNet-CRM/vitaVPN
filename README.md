@@ -4,15 +4,15 @@
 
 ## اندروید **1.0.28**
 
-[صفحهٔ انتشار و فایل‌های GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/android-v1.0.28-168) · [صفحهٔ دانلود سایت](https://app.barfisho.ir/apps)
+[صفحهٔ انتشار و فایل‌های GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/android-v1.0.28-170) · [صفحهٔ دانلود سایت](https://app.barfisho.ir/apps)
 
 ### اندروید ۸ و بالاتر
-- [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-168-arm64-v8a-Android8plus.apk)
-- [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-168-armeabi-v7a-Android8plus.apk)
+- [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-170/VitaVPN-1.0.28-170-arm64-v8a-Android8plus.apk)
+- [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-170/VitaVPN-1.0.28-170-armeabi-v7a-Android8plus.apk)
 
 ### اندروید ۷ و ۷٫۱
-- [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-167-arm64-v8a-Android7.apk)
-- [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-168/VitaVPN-1.0.28-167-armeabi-v7a-Android7.apk)
+- [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-170/VitaVPN-1.0.28-169-arm64-v8a-Android7.apk)
+- [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.28-170/VitaVPN-1.0.28-169-armeabi-v7a-Android7.apk)
 
 ## ویندوز **1.0.30**
 
