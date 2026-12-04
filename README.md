@@ -14,9 +14,9 @@
 - [گوشی ARM ۶۴بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.31-184/VitaVPN-1.0.31-183-arm64-v8a-Android7.apk)
 - [گوشی ARM ۳۲بیتی](https://github.com/VitaNet-CRM/vitaVPN/releases/download/android-v1.0.31-184/VitaVPN-1.0.31-183-armeabi-v7a-Android7.apk)
 
-## ویندوز **1.0.34**
+## ویندوز **1.0.35**
 
-[نصب‌کننده و فایل‌های MSI در GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/windows-v1.0.34) · [MSI ۶۴ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.34-x64.msi) · [MSI ۳۲ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.34-x86.msi)
+[نصب‌کننده و فایل‌های MSI در GitHub](https://github.com/VitaNet-CRM/vitaVPN/releases/tag/windows-v1.0.35) · [MSI ۶۴ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.35-x64.msi) · [MSI ۳۲ بیتی از سایت](https://app.barfisho.ir/downloads/windows/vitaVPN-1.0.35-x86.msi)
 
 ## پایداری دریافت اطلاعات از CRM
 
